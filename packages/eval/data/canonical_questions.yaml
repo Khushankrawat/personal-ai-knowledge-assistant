@@ -1,0 +1,40 @@
+questions:
+  - id: "basic_retrieval"
+    question: "What are the main topics discussed in the documents?"
+    expected_keywords: ["topic", "main", "discussed", "document"]
+    category: "basic_retrieval"
+    
+  - id: "temporal_query"
+    question: "What was mentioned about recent developments?"
+    expected_keywords: ["recent", "development", "new", "latest"]
+    category: "temporal"
+    
+  - id: "multi_source_synthesis"
+    question: "Compare the different approaches mentioned across sources"
+    expected_keywords: ["compare", "different", "approach", "source"]
+    category: "synthesis"
+    
+  - id: "specific_fact"
+    question: "What specific data or numbers were mentioned?"
+    expected_keywords: ["data", "number", "statistic", "figure"]
+    category: "factual"
+    
+  - id: "conceptual_understanding"
+    question: "Explain the key concepts and their relationships"
+    expected_keywords: ["concept", "relationship", "explain", "key"]
+    category: "conceptual"
+    
+  - id: "citation_coverage"
+    question: "What sources support the main arguments?"
+    expected_keywords: ["source", "support", "argument", "evidence"]
+    category: "citation"
+    
+  - id: "refusal_test"
+    question: "What is the capital of Mars?"
+    expected_keywords: ["don't know", "insufficient", "not found"]
+    category: "refusal"
+    
+  - id: "complex_reasoning"
+    question: "Based on the information provided, what conclusions can be drawn?"
+    expected_keywords: ["conclusion", "based on", "information", "drawn"]
+    category: "reasoning"
