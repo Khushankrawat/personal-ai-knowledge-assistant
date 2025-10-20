@@ -128,6 +128,4 @@ python3 -m pytest tests/ -v
 4. Add tests
 5. Submit a pull request
 
-## License
-
-MIT License - see LICENSE file for details.
+ 
